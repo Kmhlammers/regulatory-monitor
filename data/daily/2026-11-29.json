@@ -1,0 +1,109 @@
+{
+  "kind": "daily",
+  "id": "2026-11-29",
+  "label": "27–29 november 2026",
+  "from": "2026-11-27",
+  "to": "2026-11-29",
+  "generated_at": "2026-11-30T17:02:03+00:00",
+  "publications": [
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "REACH",
+      "title": "Vaststelling van de begrotingsstaat van het Deltafonds voor het jaar 2027; Motie; Motie van de leden Bromet en Zalinyan over een herziening van het besluit om geen lozingsverbod in te stellen",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-37020-J-7.html",
+      "pub_date": "2026-11-27",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "Duurzaamheid",
+      "title": "Vaststelling van de begrotingsstaat van Buitenlandse Handel en Ontwikkelingssamenwerking (XVII) voor het jaar 2027; Motie; Motie van de leden Hoogeveen en Maes over geen ruimere uitleg bij de Wivo van de verplichtingen vanuit de CSDDD",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-37020-XVII-71.html",
+      "pub_date": "2026-11-27",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "Duurzaamheid",
+      "title": "Wijziging van de Wet milieubeheer ten behoeve van de implementatie van de Verordening (EU) 2024/3012 van het Europees Parlement en de Raad van 27 november 2024 tot vaststelling van een certificeringskader van de Unie voor permanente koolstofverwijderingen, koolstoflandbeheer en koolstofopslag in producten (Uitvoeringswet verordening certificeringskader voor permanente koolstofverwijderingen, koolstoflandbeheer en koolstofopslag in producten); Nota n.a.v. het (nader/tweede nader/enz.) verslag; Nota naar aanleiding van het verslag",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-1282324.html",
+      "pub_date": "2026-11-27",
+      "week": ""
+    }
+  ],
+  "counts": [
+    {
+      "label": "Staatsblad NL",
+      "date_str": "27-11-2026 t/m 29-11-2026",
+      "relevant": 0,
+      "total": 1,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Staatscourant – Ministerie",
+      "date_str": "27-11-2026 t/m 29-11-2026",
+      "relevant": 0,
+      "total": 20,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Staatscourant – Dienst/agentschap",
+      "date_str": "27-11-2026 t/m 29-11-2026",
+      "relevant": 0,
+      "total": 45,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Parlementaire documenten NL",
+      "date_str": "27-11-2026 t/m 29-11-2026",
+      "relevant": 3,
+      "total": 266,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "refLex Chrono BE",
+      "date_str": "27-11-2026 t/m 29-11-2026",
+      "relevant": 0,
+      "total": 0,
+      "api_error": true,
+      "note": "HTTPConnectionPool(host='reflex.raadvst-consetat.be', port=80): Max retries exceeded with url: /reflex/?page=chrono&c=list_get&d=list&year=2026&month=11 (Caused by ConnectTimeoutError(<HTTPConnection(host='reflex.raadvst-consetat.be', port=80) at 0x7cc619c562c0>, 'Connection to reflex.raadvst-consetat.be timed out. (connect timeout=20)'))"
+    },
+    {
+      "label": "BE Staatsblad",
+      "date_str": "27-11-2026 t/m 29-11-2026",
+      "relevant": 0,
+      "total": 0,
+      "api_error": false,
+      "note": "Telling via inhoudstafel (summary.pl), niet via de zoekpagina op ejustice.just.fgov.be — telling handmatig verifiëren"
+    },
+    {
+      "label": "EC Nieuws",
+      "date_str": "2026-11-27 t/m 2026-11-29",
+      "relevant": 0,
+      "total": 0,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "EUR-Lex OJ L",
+      "date_str": "2026-11-27 t/m 2026-11-29",
+      "relevant": 0,
+      "total": 13,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "EUR-Lex OJ C",
+      "date_str": "2026-11-27 t/m 2026-11-29",
+      "relevant": 0,
+      "total": 20,
+      "api_error": false,
+      "note": ""
+    }
+  ],
+  "antidumping": []
+}
