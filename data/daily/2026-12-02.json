@@ -1,0 +1,125 @@
+{
+  "kind": "daily",
+  "id": "2026-12-02",
+  "label": "2 december 2026",
+  "from": "2026-12-02",
+  "to": "2026-12-02",
+  "generated_at": "2026-12-03T05:09:25+00:00",
+  "publications": [
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "Medical devices",
+      "title": "Problematiek rondom stikstof en PFAS; Brief regering; Appreciatie van de gewijzigde motie van de leden Kostić en Teunissen over inzetten op het stimuleren van de beschikbaarheid van pfas-vrije geneesmiddelen en medische hulpmiddelen (Kamerstuk 37020-XII-66)",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-1283106.html",
+      "pub_date": "2026-12-02",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "Medical devices",
+      "title": "Beslisnota bij Kamerbrief over appreciatie van de gewijzigde motie van de leden Kostić en Teunissen over inzetten op het stimuleren van de beschikbaarheid van pfas-vrije geneesmiddelen en medische hulpmiddelen (t.v.v. 37020-XII-41)",
+      "url": "https://zoek.officielebekendmakingen.nl/blg-1283107.html",
+      "pub_date": "2026-12-02",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "REACH",
+      "title": "Uitstel beantwoording vragen van het lid Kostić over de vloedgolf van PFAS door de groei van de AI-industrie en datacenters",
+      "url": "https://zoek.officielebekendmakingen.nl/ah-tk-20262027-491.html",
+      "pub_date": "2026-12-02",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "Speelgoed",
+      "title": "De berichten ‘NVWA onder vuur: asbest in speelgoed ten onrechte afgedaan als ‘verwaarloosbaar risico’’ en ‘Uit honderden interne stukken blijkt: pas als nieuws over asbest in speelgoed naar buiten komt, schaalt de NVWA op’",
+      "url": "https://zoek.officielebekendmakingen.nl/kv-1283131.html",
+      "pub_date": "2026-12-02",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "Duurzaamheid",
+      "title": "Het artikel 'Strenge duurzaamheidskeuzes kosten pensioenfondsen rendement'",
+      "url": "https://zoek.officielebekendmakingen.nl/kv-1283133.html",
+      "pub_date": "2026-12-02",
+      "week": ""
+    }
+  ],
+  "counts": [
+    {
+      "label": "Staatsblad NL",
+      "date_str": "02-12-2026",
+      "relevant": 0,
+      "total": 6,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Staatscourant – Ministerie",
+      "date_str": "02-12-2026",
+      "relevant": 0,
+      "total": 37,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Staatscourant – Dienst/agentschap",
+      "date_str": "02-12-2026",
+      "relevant": 0,
+      "total": 23,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Parlementaire documenten NL",
+      "date_str": "02-12-2026",
+      "relevant": 5,
+      "total": 209,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "refLex Chrono BE",
+      "date_str": "02-12-2026",
+      "relevant": 0,
+      "total": 0,
+      "api_error": true,
+      "note": "HTTPConnectionPool(host='reflex.raadvst-consetat.be', port=80): Max retries exceeded with url: /reflex/?page=chrono&c=list_get&d=list&year=2026&month=12 (Caused by ConnectTimeoutError(<HTTPConnection(host='reflex.raadvst-consetat.be', port=80) at 0x7bba05452190>, 'Connection to reflex.raadvst-consetat.be timed out. (connect timeout=20)'))"
+    },
+    {
+      "label": "BE Staatsblad",
+      "date_str": "02-12-2026",
+      "relevant": 0,
+      "total": 0,
+      "api_error": false,
+      "note": "Telling via inhoudstafel (summary.pl), niet via de zoekpagina op ejustice.just.fgov.be — telling handmatig verifiëren"
+    },
+    {
+      "label": "EC Nieuws",
+      "date_str": "2026-12-02",
+      "relevant": 0,
+      "total": 9,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "EUR-Lex OJ L",
+      "date_str": "2026-12-02",
+      "relevant": 0,
+      "total": 16,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "EUR-Lex OJ C",
+      "date_str": "2026-12-02",
+      "relevant": 0,
+      "total": 9,
+      "api_error": false,
+      "note": ""
+    }
+  ],
+  "antidumping": []
+}
