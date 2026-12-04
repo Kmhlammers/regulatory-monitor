@@ -1,0 +1,109 @@
+{
+  "kind": "daily",
+  "id": "2026-12-03",
+  "label": "3 december 2026",
+  "from": "2026-12-03",
+  "to": "2026-12-03",
+  "generated_at": "2026-12-04T06:01:46+00:00",
+  "publications": [
+    {
+      "source": "Staatscourant – Ministerie",
+      "topic": "Duurzaamheid",
+      "title": "Regeling van de Minister van Klimaat en Groene Groei van 15 november 2026, nr. IENW/BSK/660887, houdende regels ter implementatie van de doelstellingen voor hergebruik en recycling en indicatoren voor de afvalpreventiemaatregelen die zijn gesteld in de Richtlijn (EU) 2018/851 van het Europees Parlement en de Raad van 30 mei 2018 tot wijziging van Richtlijn 2008/98/EG betreffende afvalstoffen (Regeling indicatoren en doelstellingen kaderrichtlijn afvalstoffen) [KetenID WGK29559]",
+      "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-41483.html",
+      "pub_date": "2026-12-03",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "General product safety",
+      "title": "Vaststelling van de begrotingsstaten van het Ministerie van Defensie (X) voor het jaar 2027; Brief regering; Uitstel toezending reactie op burgerbrief over het Jaarplan Kustwacht Caribisch Gebied 2026",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-1283364.html",
+      "pub_date": "2026-12-03",
+      "week": ""
+    },
+    {
+      "source": "EUR-Lex OJ L",
+      "topic": "Elektrische apparaten",
+      "title": "UN Regulation No. 10 – Uniform provisions concerning the approval of vehicles with regard to electromagnetic compatibility [2026/2583]",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L:2026:2583",
+      "pub_date": "2026-12-03",
+      "week": ""
+    }
+  ],
+  "counts": [
+    {
+      "label": "Staatsblad NL",
+      "date_str": "03-12-2026",
+      "relevant": 0,
+      "total": 1,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Staatscourant – Ministerie",
+      "date_str": "03-12-2026",
+      "relevant": 1,
+      "total": 29,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Staatscourant – Dienst/agentschap",
+      "date_str": "03-12-2026",
+      "relevant": 0,
+      "total": 16,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Parlementaire documenten NL",
+      "date_str": "03-12-2026",
+      "relevant": 1,
+      "total": 158,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "refLex Chrono BE",
+      "date_str": "03-12-2026",
+      "relevant": 0,
+      "total": 0,
+      "api_error": true,
+      "note": "HTTPConnectionPool(host='reflex.raadvst-consetat.be', port=80): Max retries exceeded with url: /reflex/?page=chrono&c=list_get&d=list&year=2026&month=12 (Caused by ConnectTimeoutError(<HTTPConnection(host='reflex.raadvst-consetat.be', port=80) at 0x795445e3aea0>, 'Connection to reflex.raadvst-consetat.be timed out. (connect timeout=20)'))"
+    },
+    {
+      "label": "BE Staatsblad",
+      "date_str": "03-12-2026",
+      "relevant": 0,
+      "total": 0,
+      "api_error": false,
+      "note": "Telling via inhoudstafel (summary.pl), niet via de zoekpagina op ejustice.just.fgov.be — telling handmatig verifiëren"
+    },
+    {
+      "label": "EC Nieuws",
+      "date_str": "2026-12-03",
+      "relevant": 0,
+      "total": 10,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "EUR-Lex OJ L",
+      "date_str": "2026-12-03",
+      "relevant": 1,
+      "total": 14,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "EUR-Lex OJ C",
+      "date_str": "2026-12-03",
+      "relevant": 0,
+      "total": 8,
+      "api_error": false,
+      "note": ""
+    }
+  ],
+  "antidumping": []
+}
