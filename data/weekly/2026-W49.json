@@ -1,0 +1,173 @@
+{
+  "kind": "weekly",
+  "id": "2026-W49",
+  "label": "week 49 · 2026",
+  "from": "2026-11-30",
+  "to": "2026-12-06",
+  "generated_at": "2026-12-07T19:39:13+00:00",
+  "publications": [
+    {
+      "source": "COM-documenten",
+      "topic": "Elektrische apparaten",
+      "title": "Proposal for a COUNCIL REGULATION setting ecodesign requirements for space heaters, combination heaters and solar devices, repealing Commission Regulation (EU) No 813/2013 and Council Directive 92/42/EEC",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0639",
+      "pub_date": "2026-11-30",
+      "week": "2026-W49"
+    },
+    {
+      "source": "SEC/SWD",
+      "topic": "Elektrische apparaten",
+      "title": "COMMISSION STAFF WORKING DOCUMENT IMPACT ASSESSMENT REPORT Accompanying the document Proposal for a COUNCIL REGULATION setting ecodesign requirements for space heaters, combination heaters and solar devices, repealing Commission Regulation (EU) No 813/2013 and repealing Council Directive 92/42/EEC and COMMISSION DELEGATED REGULATION supplementing Regulation (EU) 2017/1369 of the European Parliament and of the Council with regard to energy labelling of space heaters, combination heaters, solar devices, temperature controls, shower water heat recovery devices and packages of those products, and repealing Commission Delegated Regulation (EU) No 811/2013",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026SC0349",
+      "pub_date": "2026-11-30",
+      "week": "2026-W49"
+    },
+    {
+      "source": "SEC/SWD",
+      "topic": "Elektrische apparaten",
+      "title": "COMMISSION STAFF WORKING DOCUMENT EXECUTIVE SUMMARY OF THE IMPACT ASSESSMENT REPORT Accompanying the document Proposal for a COUNCIL REGULATION setting ecodesign requirements for space heaters, combination heaters and solar devices, repealing Commission Regulation (EU) No 813/2013 and repealing Council Directive 92/42/EEC and COMMISSION DELEGATED REGULATION supplementing Regulation (EU) 2017/1369 of the European Parliament and of the Council with regard to energy labelling of space heaters, combination heaters, solar devices, temperature controls, shower water heat recovery devices and packages of those products, and repealing Commission Delegated Regulation (EU) No 811/2013",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026SC0350",
+      "pub_date": "2026-11-30",
+      "week": "2026-W49"
+    },
+    {
+      "source": "SEC/SWD",
+      "topic": "Elektrische apparaten",
+      "title": "COMMISSION STAFF WORKING DOCUMENT IMPACT ASSESSMENT REPORT Accompanying the documents COMMISSION REGULATION setting ecodesign requirements for water heaters, solar devices and hot water storage tanks, and repealing Commission Regulation (EU) No 814/2013 and COMMISSION DELEGATED REGULATION supplementing Regulation (EU) 2017/1369 of the European Parliament and of the Council with regard to the energy labelling of water heaters, solar devices, shower water heat recovery devices, packages of those products and hot water storage tanks, and repealing Commission Delegated Regulation (EU) No 812/2013",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026SC0555",
+      "pub_date": "2026-11-30",
+      "week": "2026-W49"
+    },
+    {
+      "source": "SEC/SWD",
+      "topic": "Elektrische apparaten",
+      "title": "COMMISSION STAFF WORKING DOCUMENT EXECUTIVE SUMMARY OF THE IMPACT ASSESSMENT REPORT Accompanying the documents COMMISSION REGULATION setting ecodesign requirements for water heaters, solar devices and hot water storage tanks, and repealing Commission Regulation (EU) No 814/2013 and COMMISSION DELEGATED REGULATION supplementing Regulation (EU) 2017/1369 of the European Parliament and of the Council with regard to the energy labelling of water heaters, solar devices, shower water heat recovery devices, packages of those products and hot water storage tanks, and repealing Commission Delegated Regulation (EU) No 812/2013",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026SC0556",
+      "pub_date": "2026-11-30",
+      "week": "2026-W49"
+    },
+    {
+      "source": "Nieuws en media | NVWA",
+      "topic": "Speelgoed",
+      "title": "Nvwa nog te veel houten speelgoed voldoet niet aan alle veiligheidseisen",
+      "url": "https://www.nvwa.nl/actueel/nieuws/2026/12/02/nvwa-nog-te-veel-houten-speelgoed-voldoet-niet-aan-alle-veiligheidseisen",
+      "pub_date": "2026-12-02",
+      "week": "2026-W49"
+    }
+  ],
+  "counts": [
+    {
+      "label": "COM-documenten",
+      "date_str": "2026-11-30 t/m 2026-12-06",
+      "relevant": 1,
+      "total": 6,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "JOIN-documenten",
+      "date_str": "2026-11-30 t/m 2026-12-06",
+      "relevant": 0,
+      "total": 0,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "SEC/SWD",
+      "date_str": "2026-11-30 t/m 2026-12-06",
+      "relevant": 4,
+      "total": 22,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "ROW",
+      "date_str": "2026-11-30 t/m 2026-12-06",
+      "relevant": 0,
+      "total": 0,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "E-justice België (Justel)",
+      "date_str": "30-11-2026 t/m 06-12-2026",
+      "relevant": 0,
+      "total": 0,
+      "api_error": false,
+      "note": "Justel-index loopt enkele dagen achter op het Belgisch Staatsblad — draai zo nodig ook de voorgaande week"
+    },
+    {
+      "label": "Nieuws en media | NVWA",
+      "date_str": "2026-11-30 t/m 2026-12-06",
+      "relevant": 1,
+      "total": 7,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Documenten | NVWA",
+      "date_str": "2026-11-30 t/m 2026-12-06",
+      "relevant": 0,
+      "total": 118,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Nieuws | Nederlandse Arbeidsinspectie",
+      "date_str": "2026-11-30 t/m 2026-12-06",
+      "relevant": 0,
+      "total": 1,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Publicaties | Nederlandse Arbeidsinspectie",
+      "date_str": "2026-11-30 t/m 2026-12-06",
+      "relevant": 0,
+      "total": 0,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Nieuws | ACM",
+      "date_str": "2026-11-30 t/m 2026-12-06",
+      "relevant": 0,
+      "total": 3,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Publicaties | Federaal Agentschap voor de veiligheid van de voedselketen",
+      "date_str": "2026-11-30 t/m 2026-12-06",
+      "relevant": 0,
+      "total": 0,
+      "api_error": true,
+      "note": "RSS-feed kon niet geparsed worden: <unknown>:14:407: not well-formed (invalid token)"
+    },
+    {
+      "label": "Nieuws | Federaal Agentschap voor de veiligheid van de voedselketen",
+      "date_str": "2026-11-30 t/m 2026-12-06",
+      "relevant": 0,
+      "total": 0,
+      "api_error": true,
+      "note": "RSS-feed kon niet geparsed worden: <unknown>:14:407: not well-formed (invalid token)"
+    },
+    {
+      "label": "Nieuws | FOD Volksgezondheid",
+      "date_str": "2026-11-30 t/m 2026-12-06",
+      "relevant": 0,
+      "total": 0,
+      "api_error": true,
+      "note": "403 Client Error: Forbidden for url: https://www.health.belgium.be/nl/nieuws"
+    },
+    {
+      "label": "News - ECHA",
+      "date_str": "2026-11-30 t/m 2026-12-06",
+      "relevant": 0,
+      "total": 0,
+      "api_error": true,
+      "note": "403 Client Error: Forbidden for url: https://echa.europa.eu/nl/rss/news"
+    }
+  ],
+  "antidumping": []
+}
