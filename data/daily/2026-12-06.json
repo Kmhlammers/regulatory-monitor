@@ -1,0 +1,147 @@
+{
+  "kind": "daily",
+  "id": "2026-12-06",
+  "label": "4–6 december 2026",
+  "from": "2026-12-04",
+  "to": "2026-12-06",
+  "generated_at": "2026-12-07T17:08:45+00:00",
+  "publications": [
+    {
+      "source": "Staatscourant – Ministerie",
+      "topic": "Duurzaamheid",
+      "title": "Regeling van de Minister van Klimaat en Groene Groei van 26 november 2026, nr. IENW/BSK-2026/219802, tot wijziging van de Regeling EG-verordening overbrenging van afvalstoffen in verband met de uitvoering van Verordening (EU) 2024/1157 van het Europees Parlement en de Raad van 11 april 2024 betreffende de overbrenging van afvalstoffen (Regeling uitvoering EU-verordening overbrenging van afvalstoffen) [KetenID WGK 029508]",
+      "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-42247.html",
+      "pub_date": "2026-12-04",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "Duurzaamheid",
+      "title": "Wijziging van de Wet milieubeheer en de Uitvoeringswet digitaledienstenverordening in verband met de implementatie van Richtlijn 2025/1892 van het Europees Parlement en de Raad van 10 september 2025 tot wijziging van Richtlijn 2008/98/EG betreffende afvalstoffen; Verslag (initiatief)wetsvoorstel (nader); Verslag",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-1283561.html",
+      "pub_date": "2026-12-04",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "ESPR/Ecodesign",
+      "title": "Vaststelling van de begrotingsstaten van Volkshuisvesting en Ruimtelijke Ordening (XXII) voor het jaar 2027; Motie; Motie van het lid Mathijsen over het uitfaseren van energielabel C en D meenemen in gesprekken over de herijking van de Nationale Prestatieafspraken",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-37020-XXII-36.html",
+      "pub_date": "2026-12-04",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "REACH",
+      "title": "Inbreng verslag van een schriftelijk overleg over RIVM-briefrapport 'PFAS in bloed van volwassenen in Nederland' (Kamerstuk 35334-484)",
+      "url": "https://zoek.officielebekendmakingen.nl/nds-tk-2026D56064.html",
+      "pub_date": "2026-12-04",
+      "week": ""
+    },
+    {
+      "source": "EUR-Lex OJ L",
+      "topic": "Douane & Handelsbeleid",
+      "title": "Commission Implementing Regulation (EU) 2026/2656 of 3 December 2026 imposing a definitive countervailing duty and definitively collecting the provisional duty imposed on imports of certain lightweight thermal paper originating in the People’s Republic of China",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L:2026:2656",
+      "pub_date": "2026-12-04",
+      "week": ""
+    },
+    {
+      "source": "EUR-Lex OJ L",
+      "topic": "Douane & Handelsbeleid",
+      "title": "Commission Implementing Regulation (EU) 2026/2650 of 3 December 2026 imposing a definitive countervailing duty on imports of new pneumatic tyres, of rubber, of a kind used on motor cars, buses or lorries with a load index not exceeding 121 (tyres) originating in the People’s Republic of China and amending Implementing Regulation (EU) 2026/1540 imposing a definitive anti-dumping duty on imports of new pneumatic tyres, of rubber, of a kind used on motor cars, buses or lorries with a load index not exceeding 121 (tyres) originating in the People’s Republic of China",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L:2026:2650",
+      "pub_date": "2026-12-04",
+      "week": ""
+    },
+    {
+      "source": "EUR-Lex OJ C",
+      "topic": "Elektrische apparaten",
+      "title": "Opinion of the European Economic and Social Committee – Proposal for a Regulation of the European Parliament and of the Council amending Regulation (EU) 2017/1369 and Regulation (EU) 2020/740 as regards simplification and better use of digital options for energy and tyre labelling (COM(2026) 565 final) – 2026/0169 (COD)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:C:2026:5929",
+      "pub_date": "2026-12-04",
+      "week": ""
+    }
+  ],
+  "counts": [
+    {
+      "label": "Staatsblad NL",
+      "date_str": "04-12-2026 t/m 06-12-2026",
+      "relevant": 0,
+      "total": 0,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Staatscourant – Ministerie",
+      "date_str": "04-12-2026 t/m 06-12-2026",
+      "relevant": 1,
+      "total": 19,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Staatscourant – Dienst/agentschap",
+      "date_str": "04-12-2026 t/m 06-12-2026",
+      "relevant": 0,
+      "total": 111,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Parlementaire documenten NL",
+      "date_str": "04-12-2026 t/m 06-12-2026",
+      "relevant": 3,
+      "total": 247,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "refLex Chrono BE",
+      "date_str": "04-12-2026 t/m 06-12-2026",
+      "relevant": 0,
+      "total": 0,
+      "api_error": true,
+      "note": "HTTPConnectionPool(host='reflex.raadvst-consetat.be', port=80): Max retries exceeded with url: /reflex/?page=chrono&c=list_get&d=list&year=2026&month=12 (Caused by ConnectTimeoutError(<HTTPConnection(host='reflex.raadvst-consetat.be', port=80) at 0x7a184f652060>, 'Connection to reflex.raadvst-consetat.be timed out. (connect timeout=20)'))"
+    },
+    {
+      "label": "BE Staatsblad",
+      "date_str": "04-12-2026 t/m 06-12-2026",
+      "relevant": 0,
+      "total": 0,
+      "api_error": false,
+      "note": "Telling via inhoudstafel (summary.pl), niet via de zoekpagina op ejustice.just.fgov.be — telling handmatig verifiëren"
+    },
+    {
+      "label": "EC Nieuws",
+      "date_str": "2026-12-04 t/m 2026-12-06",
+      "relevant": 0,
+      "total": 7,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "EUR-Lex OJ L",
+      "date_str": "2026-12-04 t/m 2026-12-06",
+      "relevant": 2,
+      "total": 18,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "EUR-Lex OJ C",
+      "date_str": "2026-12-04 t/m 2026-12-06",
+      "relevant": 1,
+      "total": 28,
+      "api_error": false,
+      "note": ""
+    }
+  ],
+  "antidumping": [
+    {
+      "source": "EUR-Lex OJ L",
+      "title": "Commission Implementing Regulation (EU) 2026/2650 of 3 December 2026 imposing a definitive countervailing duty on imports of new pneumatic tyres, of rubber, of a kind used on motor cars, buses or lorries with a load index not exceeding 121 (tyres) originating in the People’s Republic of China and amending Implementing Regulation (EU) 2026/1540 imposing a definitive anti-dumping duty on imports of new pneumatic tyres, of rubber, of a kind used on motor cars, buses or lorries with a load index not exceeding 121 (tyres) originating in the People’s Republic of China",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L:2026:2650"
+    }
+  ]
+}
