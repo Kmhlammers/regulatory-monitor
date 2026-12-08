@@ -1,0 +1,133 @@
+{
+  "kind": "daily",
+  "id": "2026-12-07",
+  "label": "7 december 2026",
+  "from": "2026-12-07",
+  "to": "2026-12-07",
+  "generated_at": "2026-12-08T16:49:36+00:00",
+  "publications": [
+    {
+      "source": "Staatscourant – Dienst/agentschap",
+      "topic": "General product safety",
+      "title": "Aanwijzing als Notified Body Marine Equipment Directive, Inspectie Leefomgeving en Transport",
+      "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-42762.html",
+      "pub_date": "2026-12-07",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "REACH",
+      "title": "Overzicht dierproeven 2023-2025",
+      "url": "https://zoek.officielebekendmakingen.nl/blg-1283841.html",
+      "pub_date": "2026-12-07",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "REACH",
+      "title": "Problematiek rondom stikstof en PFAS; Brief regering; Nazending juiste versie brief over emissienormen stikstof en klimaat in relatie tot biologische en extensieve bedrijven",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-1283797.html",
+      "pub_date": "2026-12-07",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "Duurzaamheid",
+      "title": "Digitaal pakket van de Europese Commissie COM(2025)835, COM(2025)836, COM(2025)837, COM(2025)838; Derde verslag van de rapporteurs Omnibus AI en Omnibus Digitaal betreffende de gevoerde gesprekken met eerder geraadpleegde actoren over nieuwe inzichten, aandachtspunten en zorgen inzake de Omnibus Digitaal",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-1284009.html",
+      "pub_date": "2026-12-07",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "Duurzaamheid",
+      "title": "Voorstel van wet van de leden Klaver en Ouwehand tot wijziging van de Wet milieubeheer en de Wet op de economische delicten in verband met de invoering van een vuurwerkverbod voor consumenten (Wet veilige jaarwisseling); Brief van de staatssecretaris van I&W en de minister van J&V over implementatie van de Wet veilige jaarwisseling en uitwerking van de gestelde voorwaarden",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-1283937.html",
+      "pub_date": "2026-12-07",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "REACH",
+      "title": "Dierproeven; Brief regering; Afschrift brief aan de Eerste Kamer betreffende mijn reactie op vragen naar aanleiding van de brief over de toekomst van onderzoek met apen in Nederland",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-1283838.html",
+      "pub_date": "2026-12-07",
+      "week": ""
+    }
+  ],
+  "counts": [
+    {
+      "label": "Staatsblad NL",
+      "date_str": "07-12-2026",
+      "relevant": 0,
+      "total": 3,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Staatscourant – Ministerie",
+      "date_str": "07-12-2026",
+      "relevant": 0,
+      "total": 20,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Staatscourant – Dienst/agentschap",
+      "date_str": "07-12-2026",
+      "relevant": 1,
+      "total": 75,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Parlementaire documenten NL",
+      "date_str": "07-12-2026",
+      "relevant": 5,
+      "total": 195,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "refLex Chrono BE",
+      "date_str": "07-12-2026",
+      "relevant": 0,
+      "total": 0,
+      "api_error": true,
+      "note": "HTTPConnectionPool(host='reflex.raadvst-consetat.be', port=80): Max retries exceeded with url: /reflex/?page=chrono&c=list_get&d=list&year=2026&month=12 (Caused by ConnectTimeoutError(<HTTPConnection(host='reflex.raadvst-consetat.be', port=80) at 0x741aee43a3f0>, 'Connection to reflex.raadvst-consetat.be timed out. (connect timeout=20)'))"
+    },
+    {
+      "label": "BE Staatsblad",
+      "date_str": "07-12-2026",
+      "relevant": 0,
+      "total": 0,
+      "api_error": false,
+      "note": "Telling via inhoudstafel (summary.pl), niet via de zoekpagina op ejustice.just.fgov.be — telling handmatig verifiëren"
+    },
+    {
+      "label": "EC Nieuws",
+      "date_str": "2026-12-07",
+      "relevant": 0,
+      "total": 0,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "EUR-Lex OJ L",
+      "date_str": "2026-12-07",
+      "relevant": 0,
+      "total": 9,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "EUR-Lex OJ C",
+      "date_str": "2026-12-07",
+      "relevant": 0,
+      "total": 78,
+      "api_error": false,
+      "note": ""
+    }
+  ],
+  "antidumping": []
+}
