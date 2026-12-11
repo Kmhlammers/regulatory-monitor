@@ -1,0 +1,125 @@
+{
+  "kind": "daily",
+  "id": "2026-12-10",
+  "label": "10 december 2026",
+  "from": "2026-12-10",
+  "to": "2026-12-10",
+  "generated_at": "2026-12-11T22:02:59+00:00",
+  "publications": [
+    {
+      "source": "Staatsblad NL",
+      "topic": "ESPR/Ecodesign",
+      "title": "Wet van 2 december 2026 tot wijziging van wetten op het terrein van onderwijs, cultuur en wetenschap in verband met het repareren van wetstechnische en redactionele vergissingen en verschrijvingen (Reparatiewet OCW 2026)",
+      "url": "https://zoek.officielebekendmakingen.nl/stb-2026-446.html",
+      "pub_date": "2026-12-10",
+      "week": ""
+    },
+    {
+      "source": "Staatscourant – Ministerie",
+      "topic": "General product safety",
+      "title": "Regeling van de Minister van Volksgezondheid, Welzijn en Sport van 2 december 2026, kenmerk kenmerk 4577047-1106876-WJZ, houdende wijziging van de Warenwetregeling doorberekening kosten in verband met de aanpassing van de tarieven NVWA en COKZ [KetenID WGK029773]",
+      "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-43289.html",
+      "pub_date": "2026-12-10",
+      "week": ""
+    },
+    {
+      "source": "Staatscourant – Ministerie",
+      "topic": "Medical devices",
+      "title": "Mededeling van de Minister van Volksgezondheid, Welzijn en Sport van 2 december 2026, houdende verlening van een ontheffing op grond van de Wet medische hulpmiddelen",
+      "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-43343.html",
+      "pub_date": "2026-12-10",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "REACH",
+      "title": "Problematiek rondom stikstof en PFAS; Verslag van een nader schriftelijk overleg met de minister van LVVN over Programma Maatwerk PAS-melders in verhouding tot Lelystad Airport",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-1284849.html",
+      "pub_date": "2026-12-10",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "Duurzaamheid",
+      "title": "Mededeling van de Commissie aan het Europees Parlement, de Raad, het Europees Economisch en Sociaal Comité en het Comité van de Regio's Een eenvoudiger en sneller Europa: mededeling over uitvoering en vereenvoudiging; Brief van de voorzitter van de commissie EUZA aan de Voorzitter van de Eerste Kamer houdende het verzoek aan de Kamer om in te stemmen met de voorlichtingsaanvraag aan de Afdeling advisering van de Raad van State inzake Europese omnibuswetgeving",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-1284805.html",
+      "pub_date": "2026-12-10",
+      "week": ""
+    }
+  ],
+  "counts": [
+    {
+      "label": "Staatsblad NL",
+      "date_str": "10-12-2026",
+      "relevant": 1,
+      "total": 7,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Staatscourant – Ministerie",
+      "date_str": "10-12-2026",
+      "relevant": 2,
+      "total": 35,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Staatscourant – Dienst/agentschap",
+      "date_str": "10-12-2026",
+      "relevant": 0,
+      "total": 42,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Parlementaire documenten NL",
+      "date_str": "10-12-2026",
+      "relevant": 2,
+      "total": 234,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "refLex Chrono BE",
+      "date_str": "10-12-2026",
+      "relevant": 0,
+      "total": 0,
+      "api_error": true,
+      "note": "HTTPConnectionPool(host='reflex.raadvst-consetat.be', port=80): Max retries exceeded with url: /reflex/?page=chrono&c=list_get&d=list&year=2026&month=12 (Caused by ConnectTimeoutError(<HTTPConnection(host='reflex.raadvst-consetat.be', port=80) at 0x78d74e856650>, 'Connection to reflex.raadvst-consetat.be timed out. (connect timeout=20)'))"
+    },
+    {
+      "label": "BE Staatsblad",
+      "date_str": "10-12-2026",
+      "relevant": 0,
+      "total": 0,
+      "api_error": false,
+      "note": "Telling via inhoudstafel (summary.pl), niet via de zoekpagina op ejustice.just.fgov.be — telling handmatig verifiëren"
+    },
+    {
+      "label": "EC Nieuws",
+      "date_str": "2026-12-10",
+      "relevant": 0,
+      "total": 3,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "EUR-Lex OJ L",
+      "date_str": "2026-12-10",
+      "relevant": 0,
+      "total": 9,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "EUR-Lex OJ C",
+      "date_str": "2026-12-10",
+      "relevant": 0,
+      "total": 13,
+      "api_error": false,
+      "note": ""
+    }
+  ],
+  "antidumping": []
+}
