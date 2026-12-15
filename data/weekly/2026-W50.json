@@ -1,0 +1,165 @@
+{
+  "kind": "weekly",
+  "id": "2026-W50",
+  "label": "week 50 · 2026",
+  "from": "2026-12-07",
+  "to": "2026-12-13",
+  "generated_at": "2026-12-15T01:50:04+00:00",
+  "publications": [
+    {
+      "source": "COM-documenten",
+      "topic": "Kritieke grondstoffen",
+      "title": "REPORT FROM THE COMMISSION TO THE COUNCIL AND THE EUROPEAN PARLIAMENT on the indicative projections of the annual consumption of critical raw materials in 2030, 2040 and 2050, and indicative benchmarks for extraction and processing per strategic raw material for 2030 pursuant to Article 44(1) of the Critical Raw Materials Act",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026DC0631",
+      "pub_date": "2026-12-08",
+      "week": "2026-W50"
+    },
+    {
+      "source": "SEC/SWD",
+      "topic": "Kritieke grondstoffen",
+      "title": "COMMISSION STAFF WORKING DOCUMENT Projections of EU consumption per critical raw material for manufacturing and its evolution up to 2050 Accompanying the document Report from the Commission to the Council and the European Parliament on the indicative projections of the annual consumption of critical raw materials in 2030, 2040 and 2050, and indicative benchmarks for extraction and processing per strategic raw materials for 2030 pursuant to Article 44(1) of the Critical Raw Materials Act",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026SC0347",
+      "pub_date": "2026-12-08",
+      "week": "2026-W50"
+    },
+    {
+      "source": "SEC/SWD",
+      "topic": "PBM",
+      "title": "COMMISSION STAFF WORKING DOCUMENT Subsidiarity Grid Accompanying the document PROPOSAL FOR A REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL establishing rules for product compliance, accreditation, and market surveillance, amending Regulations (EU) No 305/2011, (EU) 2016/425, (EU) 2016/426, (EU) 2019/1009, (EU) 2023/988, (EU) 2023/1230, (EU) 2023/1542, (EU) 2024/1689, (EU) 2024/1781, (EU) 2024/3015, (EU) 2024/3110, (EU) 2025/2509, (EU) 2026/405 and (EU) 2026/2108, and repealing Decision No 768/2008/EC, and Regulations (EC) No 765/2008 and (EU) 2019/1020",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026SC1184",
+      "pub_date": "2026-12-10",
+      "week": "2026-W50"
+    },
+    {
+      "source": "SEC/SWD",
+      "topic": "PBM",
+      "title": "COMMISSION STAFF WORKING DOCUMENT IMPACT ASSESSMENT REPORT Revision of the New Legislative Framework and revision of Regulation (EU) 2019/1020 on market surveillance and compliance of products Accompanying the document PROPOSAL FOR A REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL establishing rules for product compliance, accreditation, and market surveillance, amending Regulations (EU) No 305/2011, (EU) 2016/425, (EU) 2016/426, (EU) 2019/1009, (EU) 2023/988, (EU) 2023/1230, (EU) 2023/1542, (EU) 2024/1689, (EU) 2024/1781, (EU) 2024/3015, (EU) 2024/3110, (EU) 2025/2509, (EU) 2026/405 and (EU) 2026/2108, and repealing Decision No 768/2008/EC, and Regulations (EC) No 765/2008 and (EU) 2019/1020",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026SC1185",
+      "pub_date": "2026-12-10",
+      "week": "2026-W50"
+    },
+    {
+      "source": "SEC/SWD",
+      "topic": "PBM",
+      "title": "COMMISSION STAFF WORKING DOCUMENT EXECUTIVE SUMMARY OF THE IMPACT ASSESSMENT REPORT Revision of the New Legislative Framework and Revision of Regulation (EU) 2019/1020 on market surveillance and compliance of products Accompanying the document PROPOSAL FOR A REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL establishing rules for product compliance, accreditation, and market surveillance, amending Regulations (EU) No 305/2011, (EU) 2016/425, (EU) 2016/426, (EU) 2019/1009, (EU) 2023/988, (EU) 2023/1230, (EU) 2023/1542, (EU) 2024/1689, (EU) 2024/1781, (EU) 2024/3015, (EU) 2024/3110, (EU) 2025/2509, (EU) 2026/405 and (EU) 2026/2108, and repealing Decision No 768/2008/EC, and Regulations (EC) No 765/2008 and (EU) 2019/1020",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026SC1186",
+      "pub_date": "2026-12-10",
+      "week": "2026-W50"
+    }
+  ],
+  "counts": [
+    {
+      "label": "COM-documenten",
+      "date_str": "2026-12-07 t/m 2026-12-13",
+      "relevant": 1,
+      "total": 9,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "JOIN-documenten",
+      "date_str": "2026-12-07 t/m 2026-12-13",
+      "relevant": 0,
+      "total": 0,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "SEC/SWD",
+      "date_str": "2026-12-07 t/m 2026-12-13",
+      "relevant": 4,
+      "total": 8,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "ROW",
+      "date_str": "2026-12-07 t/m 2026-12-13",
+      "relevant": 0,
+      "total": 0,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "E-justice België (Justel)",
+      "date_str": "07-12-2026 t/m 13-12-2026",
+      "relevant": 0,
+      "total": 0,
+      "api_error": false,
+      "note": "Justel-index loopt enkele dagen achter op het Belgisch Staatsblad — draai zo nodig ook de voorgaande week"
+    },
+    {
+      "label": "Nieuws en media | NVWA",
+      "date_str": "2026-12-07 t/m 2026-12-13",
+      "relevant": 0,
+      "total": 0,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Documenten | NVWA",
+      "date_str": "2026-12-07 t/m 2026-12-13",
+      "relevant": 0,
+      "total": 0,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Nieuws | Nederlandse Arbeidsinspectie",
+      "date_str": "2026-12-07 t/m 2026-12-13",
+      "relevant": 0,
+      "total": 2,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Publicaties | Nederlandse Arbeidsinspectie",
+      "date_str": "2026-12-07 t/m 2026-12-13",
+      "relevant": 0,
+      "total": 1,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Nieuws | ACM",
+      "date_str": "2026-12-07 t/m 2026-12-13",
+      "relevant": 0,
+      "total": 6,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Publicaties | Federaal Agentschap voor de veiligheid van de voedselketen",
+      "date_str": "2026-12-07 t/m 2026-12-13",
+      "relevant": 0,
+      "total": 0,
+      "api_error": true,
+      "note": "RSS-feed kon niet geparsed worden: <unknown>:14:416: not well-formed (invalid token)"
+    },
+    {
+      "label": "Nieuws | Federaal Agentschap voor de veiligheid van de voedselketen",
+      "date_str": "2026-12-07 t/m 2026-12-13",
+      "relevant": 0,
+      "total": 0,
+      "api_error": true,
+      "note": "RSS-feed kon niet geparsed worden: <unknown>:14:416: not well-formed (invalid token)"
+    },
+    {
+      "label": "Nieuws | FOD Volksgezondheid",
+      "date_str": "2026-12-07 t/m 2026-12-13",
+      "relevant": 0,
+      "total": 0,
+      "api_error": true,
+      "note": "HTTPSConnectionPool(host='www.health.belgium.be', port=443): Max retries exceeded with url: /nl/nieuws (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))"
+    },
+    {
+      "label": "News - ECHA",
+      "date_str": "2026-12-07 t/m 2026-12-13",
+      "relevant": 0,
+      "total": 0,
+      "api_error": true,
+      "note": "403 Client Error: Forbidden for url: https://echa.europa.eu/nl/rss/news"
+    }
+  ],
+  "antidumping": []
+}
