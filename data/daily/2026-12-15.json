@@ -1,43 +1,11 @@
 {
   "kind": "daily",
   "id": "2026-12-15",
-  "label": "14–15 december 2026",
-  "from": "2026-12-14",
+  "label": "15 december 2026",
+  "from": "2026-12-15",
   "to": "2026-12-15",
-  "generated_at": "2026-12-16T01:18:42+00:00",
+  "generated_at": "2026-12-16T16:03:34+00:00",
   "publications": [
-    {
-      "source": "Staatsblad NL",
-      "topic": "EUDR",
-      "title": "Besluit van 7 december 2026 tot vaststelling van het tijdstip van inwerkingtreding van de Wet en het Besluit uitvoering verordening ontbossingsvrije grondstoffen en producten",
-      "url": "https://zoek.officielebekendmakingen.nl/stb-2026-458.html",
-      "pub_date": "2026-12-14",
-      "week": ""
-    },
-    {
-      "source": "Staatscourant – Dienst/agentschap",
-      "topic": "REACH",
-      "title": "Kennisgeving melding Besluit activiteiten leefomgeving buisleiding met gevaarlijke stoffen Zaak:H2008927 Winschoten, Inspectie Leefomgeving en Transport",
-      "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-43828.html",
-      "pub_date": "2026-12-14",
-      "week": ""
-    },
-    {
-      "source": "Staatscourant – Dienst/agentschap",
-      "topic": "REACH",
-      "title": "Kennisgeving melding Besluit activiteiten leefomgeving buisleiding met gevaarlijke stoffen Zaak:H2009632 Enschede, Inspectie Leefomgeving en Transport",
-      "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-43831.html",
-      "pub_date": "2026-12-14",
-      "week": ""
-    },
-    {
-      "source": "Parlementaire documenten NL",
-      "topic": "General product safety",
-      "title": "Nederlandse Voedsel- en Warenautoriteit (NVWA); Brief regering; Toezichtcapaciteit slachthuizen",
-      "url": "https://zoek.officielebekendmakingen.nl/kst-1285286.html",
-      "pub_date": "2026-12-14",
-      "week": ""
-    },
     {
       "source": "Parlementaire documenten NL",
       "topic": "Douane & Handelsbeleid",
@@ -61,84 +29,52 @@
       "url": "https://zoek.officielebekendmakingen.nl/blg-1285820.html",
       "pub_date": "2026-12-15",
       "week": ""
-    },
-    {
-      "source": "EC Nieuws",
-      "topic": "Duurzaamheid",
-      "title": "Joint Press remarks by Executive Vice-President Ribera, Executive Vice-President Séjourné and Commissioner Roswall on the Circular Economy Act",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2828",
-      "pub_date": "2026-12-14",
-      "week": ""
-    },
-    {
-      "source": "EC Nieuws",
-      "topic": "Duurzaamheid",
-      "title": "Circular Economy Act: from resource dependence to European independence",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2771",
-      "pub_date": "2026-12-14",
-      "week": ""
-    },
-    {
-      "source": "EC Nieuws",
-      "topic": "Duurzaamheid",
-      "title": "Questions and answers on the Circular Economy Act",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2773",
-      "pub_date": "2026-12-14",
-      "week": ""
-    },
-    {
-      "source": "EUR-Lex OJ L",
-      "topic": "Speelgoed",
-      "title": "Commission Implementing Decision (EU) 2026/2716 of 11 December 2026 amending Implementing Decision (EU) 2023/740 as regards harmonised standards for mechanical and physical properties, flammability, chemical toys (sets) other than experimental sets, finger paints, activity toys for domestic use, trampolines for domestic use and microbiological safety of toys containing accessible aqueous media",
-      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L:2026:2716",
-      "pub_date": "2026-12-14",
-      "week": ""
     }
   ],
   "counts": [
     {
       "label": "Staatsblad NL",
-      "date_str": "14-12-2026 t/m 15-12-2026",
-      "relevant": 1,
-      "total": 8,
+      "date_str": "15-12-2026",
+      "relevant": 0,
+      "total": 5,
       "api_error": false,
       "note": ""
     },
     {
       "label": "Staatscourant – Ministerie",
-      "date_str": "14-12-2026 t/m 15-12-2026",
+      "date_str": "15-12-2026",
       "relevant": 0,
-      "total": 58,
+      "total": 25,
       "api_error": false,
       "note": ""
     },
     {
       "label": "Staatscourant – Dienst/agentschap",
-      "date_str": "14-12-2026 t/m 15-12-2026",
-      "relevant": 2,
-      "total": 84,
+      "date_str": "15-12-2026",
+      "relevant": 0,
+      "total": 39,
       "api_error": false,
       "note": ""
     },
     {
       "label": "Parlementaire documenten NL",
-      "date_str": "14-12-2026 t/m 15-12-2026",
-      "relevant": 4,
-      "total": 566,
+      "date_str": "15-12-2026",
+      "relevant": 3,
+      "total": 323,
       "api_error": false,
       "note": ""
     },
     {
       "label": "refLex Chrono BE",
-      "date_str": "14-12-2026 t/m 15-12-2026",
+      "date_str": "15-12-2026",
       "relevant": 0,
       "total": 0,
       "api_error": true,
-      "note": "HTTPConnectionPool(host='reflex.raadvst-consetat.be', port=80): Max retries exceeded with url: /reflex/?page=chrono&c=list_get&d=list&year=2026&month=12 (Caused by ConnectTimeoutError(<HTTPConnection(host='reflex.raadvst-consetat.be', port=80) at 0x7462f2666fd0>, 'Connection to reflex.raadvst-consetat.be timed out. (connect timeout=20)'))"
+      "note": "HTTPConnectionPool(host='reflex.raadvst-consetat.be', port=80): Max retries exceeded with url: /reflex/?page=chrono&c=list_get&d=list&year=2026&month=12 (Caused by ConnectTimeoutError(<HTTPConnection(host='reflex.raadvst-consetat.be', port=80) at 0x7f657496ad70>, 'Connection to reflex.raadvst-consetat.be timed out. (connect timeout=20)'))"
     },
     {
       "label": "BE Staatsblad",
-      "date_str": "14-12-2026 t/m 15-12-2026",
+      "date_str": "15-12-2026",
       "relevant": 0,
       "total": 0,
       "api_error": false,
@@ -146,25 +82,25 @@
     },
     {
       "label": "EC Nieuws",
-      "date_str": "2026-12-14 t/m 2026-12-15",
-      "relevant": 3,
-      "total": 10,
+      "date_str": "2026-12-15",
+      "relevant": 0,
+      "total": 2,
       "api_error": false,
       "note": ""
     },
     {
       "label": "EUR-Lex OJ L",
-      "date_str": "2026-12-14 t/m 2026-12-15",
-      "relevant": 1,
-      "total": 56,
+      "date_str": "2026-12-15",
+      "relevant": 0,
+      "total": 31,
       "api_error": false,
       "note": ""
     },
     {
       "label": "EUR-Lex OJ C",
-      "date_str": "2026-12-14 t/m 2026-12-15",
+      "date_str": "2026-12-15",
       "relevant": 0,
-      "total": 113,
+      "total": 19,
       "api_error": false,
       "note": ""
     }
