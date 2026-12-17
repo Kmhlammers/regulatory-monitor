@@ -1,0 +1,133 @@
+{
+  "kind": "daily",
+  "id": "2026-12-16",
+  "label": "16 december 2026",
+  "from": "2026-12-16",
+  "to": "2026-12-16",
+  "generated_at": "2026-12-17T11:45:38+00:00",
+  "publications": [
+    {
+      "source": "Staatscourant – Ministerie",
+      "topic": "EUDR",
+      "title": "Regeling van de Minister van Landbouw, Visserij, Voedselzekerheid en Natuur, van 14 december 2026, nr. WJZ/106476199, tot wijziging van de Omgevingsregeling in verband met het aanwijzen van de Gedragscode soortenbescherming bosbeheer",
+      "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-45311.html",
+      "pub_date": "2026-12-16",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "Duurzaamheid",
+      "title": "Beleidsdoorlichting Economische Zaken en Klimaat; Brief regering; Voortgang periodieke rapportage Circulaire Economie en toezegging budgetten en instrumenten",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-1286076.html",
+      "pub_date": "2026-12-16",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "REACH",
+      "title": "Dierproeven; Brief regering; Wettelijke evaluatie Centrale Commissie Dierproeven 2020-2025",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-1286241.html",
+      "pub_date": "2026-12-16",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "Duurzaamheid",
+      "title": "Beslisnota bij Kamerbrief over voortgang periodieke rapportage Circulaire Economie en toezegging budgetten en instrumenten",
+      "url": "https://zoek.officielebekendmakingen.nl/blg-1286077.html",
+      "pub_date": "2026-12-16",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "REACH",
+      "title": "Beslisnota bij Kamerbrief over wettelijke evaluatie Centrale Commissie Dierproeven 2020-2025",
+      "url": "https://zoek.officielebekendmakingen.nl/blg-1286243.html",
+      "pub_date": "2026-12-16",
+      "week": ""
+    },
+    {
+      "source": "EUR-Lex OJ L",
+      "topic": "Duurzaamheid",
+      "title": "Commission Implementing Regulation (EU) 2026/2737 of 15 December 2026 laying down rules for the application of Directive 2008/98/EC of the European Parliament and of the Council as regards criteria to determine when plastic waste ceases to be waste",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L:2026:2737",
+      "pub_date": "2026-12-16",
+      "week": ""
+    }
+  ],
+  "counts": [
+    {
+      "label": "Staatsblad NL",
+      "date_str": "16-12-2026",
+      "relevant": 0,
+      "total": 11,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Staatscourant – Ministerie",
+      "date_str": "16-12-2026",
+      "relevant": 1,
+      "total": 40,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Staatscourant – Dienst/agentschap",
+      "date_str": "16-12-2026",
+      "relevant": 0,
+      "total": 58,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Parlementaire documenten NL",
+      "date_str": "16-12-2026",
+      "relevant": 4,
+      "total": 216,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "refLex Chrono BE",
+      "date_str": "16-12-2026",
+      "relevant": 0,
+      "total": 0,
+      "api_error": true,
+      "note": "HTTPConnectionPool(host='reflex.raadvst-consetat.be', port=80): Max retries exceeded with url: /reflex/?page=chrono&c=list_get&d=list&year=2026&month=12 (Caused by ConnectTimeoutError(<HTTPConnection(host='reflex.raadvst-consetat.be', port=80) at 0x74e507a468b0>, 'Connection to reflex.raadvst-consetat.be timed out. (connect timeout=20)'))"
+    },
+    {
+      "label": "BE Staatsblad",
+      "date_str": "16-12-2026",
+      "relevant": 0,
+      "total": 0,
+      "api_error": false,
+      "note": "Telling via inhoudstafel (summary.pl), niet via de zoekpagina op ejustice.just.fgov.be — telling handmatig verifiëren"
+    },
+    {
+      "label": "EC Nieuws",
+      "date_str": "2026-12-16",
+      "relevant": 0,
+      "total": 4,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "EUR-Lex OJ L",
+      "date_str": "2026-12-16",
+      "relevant": 1,
+      "total": 14,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "EUR-Lex OJ C",
+      "date_str": "2026-12-16",
+      "relevant": 0,
+      "total": 8,
+      "api_error": false,
+      "note": ""
+    }
+  ],
+  "antidumping": []
+}
