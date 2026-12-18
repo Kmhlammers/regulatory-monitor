@@ -1,0 +1,149 @@
+{
+  "kind": "daily",
+  "id": "2026-12-17",
+  "label": "17 december 2026",
+  "from": "2026-12-17",
+  "to": "2026-12-17",
+  "generated_at": "2026-12-18T11:26:20+00:00",
+  "publications": [
+    {
+      "source": "Staatsblad NL",
+      "topic": "Duurzaamheid",
+      "title": "Besluit van 15 december 2026 tot wijziging van enkele besluiten ter uitvoering van Verordening (EU) 2024/1157 van het Europees Parlement en de Raad van 11 april 2024 betreffende de overbrenging van afvalstoffen en ter aanvullende implementatie van Richtlijn (EU) 2018/851 van het Europees Parlement en de Raad van 30 mei 2018 tot wijziging van Richtlijn 2008/98/EG betreffende afvalstoffen (Besluit uitvoering EU-verordening overbrenging van afvalstoffen en aanvullende implementatie Kaderrichtlijn afvalstoffen) [KetenID WGK 028802]",
+      "url": "https://zoek.officielebekendmakingen.nl/stb-2026-476.html",
+      "pub_date": "2026-12-17",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "Douane & Handelsbeleid",
+      "title": "Beslisnota bij Kamerbrief met reactie op brief van Federatie Mobiliteitsbedrijven Nederland inzake gevolgen voor regionale vervoerders van het niet doorvoeren van de NS-tariefverhoging en de brief van RailGood inzake het gewijzigde amendement Schutz",
+      "url": "https://zoek.officielebekendmakingen.nl/blg-1286453.html",
+      "pub_date": "2026-12-17",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "Douane & Handelsbeleid",
+      "title": "Openbaar vervoer; Brief regering; Reactie op brief van Federatie Mobiliteitsbedrijven Nederland inzake gevolgen voor regionale vervoerders van het niet doorvoeren van de NS-tariefverhoging en de brief van RailGood inzake het gewijzigde amendement Schutz",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-1286451.html",
+      "pub_date": "2026-12-17",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "PPWR",
+      "title": "Het verbeteren van het statiegeld- en zwerfafvalbeleid.",
+      "url": "https://zoek.officielebekendmakingen.nl/kv-1286376.html",
+      "pub_date": "2026-12-17",
+      "week": ""
+    },
+    {
+      "source": "EC Nieuws",
+      "topic": "Douane & Handelsbeleid",
+      "title": "Commission updates EU steel tariff quota distribution",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852",
+      "pub_date": "2026-12-17",
+      "week": ""
+    },
+    {
+      "source": "EUR-Lex OJ L",
+      "topic": "REACH",
+      "title": "Commission Regulation (EU) 2026/2754 of 16 December 2026 amending Regulation (EC) No 1907/2006 of the European Parliament and of the Council as regards carcinogens, germ cell mutagens or reproductive toxicants subject to restrictions",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L:2026:2754",
+      "pub_date": "2026-12-17",
+      "week": ""
+    },
+    {
+      "source": "EUR-Lex OJ C",
+      "topic": "Elektrische apparaten",
+      "title": "Commission Notice in the framework of the implementation of Regulation (EU) 2020/740 of the European Parliament and of the Council on the labelling of tyres with respect to fuel efficiency and other parameters, amending Regulation (EU) 2017/1369 and repealing Regulation (EC) No 1222/2009 with regard to the wet grip grading of tyres, the measurement of rolling resistance and the verification procedure (Publication of the reference laboratories for the purpose of the alignment procedure concerning the measurement of rolling resistance of tyres for the implementation of Regulation (EU) 2020/740)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:C:2026:6620",
+      "pub_date": "2026-12-17",
+      "week": ""
+    },
+    {
+      "source": "EUR-Lex OJ C",
+      "topic": "REACH",
+      "title": "Summary of European Commission Decisions on authorisations for the placing on the market for the use and/or for use of substances listed in Annex XIV to Regulation (EC) No 1907/2006 of the European Parliament and of the Council concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH) (Published pursuant to Article 64(9) of Regulation (EC) No 1907/2006)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:C:2026:6512",
+      "pub_date": "2026-12-17",
+      "week": ""
+    }
+  ],
+  "counts": [
+    {
+      "label": "Staatsblad NL",
+      "date_str": "17-12-2026",
+      "relevant": 1,
+      "total": 5,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Staatscourant – Ministerie",
+      "date_str": "17-12-2026",
+      "relevant": 0,
+      "total": 44,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Staatscourant – Dienst/agentschap",
+      "date_str": "17-12-2026",
+      "relevant": 0,
+      "total": 57,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Parlementaire documenten NL",
+      "date_str": "17-12-2026",
+      "relevant": 3,
+      "total": 262,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "refLex Chrono BE",
+      "date_str": "17-12-2026",
+      "relevant": 0,
+      "total": 0,
+      "api_error": true,
+      "note": "HTTPConnectionPool(host='reflex.raadvst-consetat.be', port=80): Max retries exceeded with url: /reflex/?page=chrono&c=list_get&d=list&year=2026&month=12 (Caused by ConnectTimeoutError(<HTTPConnection(host='reflex.raadvst-consetat.be', port=80) at 0x7fcb8584bce0>, 'Connection to reflex.raadvst-consetat.be timed out. (connect timeout=20)'))"
+    },
+    {
+      "label": "BE Staatsblad",
+      "date_str": "17-12-2026",
+      "relevant": 0,
+      "total": 0,
+      "api_error": false,
+      "note": "Telling via inhoudstafel (summary.pl), niet via de zoekpagina op ejustice.just.fgov.be — telling handmatig verifiëren"
+    },
+    {
+      "label": "EC Nieuws",
+      "date_str": "2026-12-17",
+      "relevant": 1,
+      "total": 8,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "EUR-Lex OJ L",
+      "date_str": "2026-12-17",
+      "relevant": 1,
+      "total": 39,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "EUR-Lex OJ C",
+      "date_str": "2026-12-17",
+      "relevant": 2,
+      "total": 19,
+      "api_error": false,
+      "note": ""
+    }
+  ],
+  "antidumping": []
+}
