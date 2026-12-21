@@ -1,0 +1,133 @@
+{
+  "kind": "daily",
+  "id": "2026-12-20",
+  "label": "18–20 december 2026",
+  "from": "2026-12-18",
+  "to": "2026-12-20",
+  "generated_at": "2026-12-21T13:06:41+00:00",
+  "publications": [
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "Douane & Handelsbeleid",
+      "title": "Voorzienings- en leveringszekerheid energie; Motie; Motie van het lid Van den Berg over een overzicht waarin per warmteleverancier en tariefgebied de vaste kosten, het tarief per gigajoule en de totale jaarrekening bij een verbruik van 25 gigajoule voor 2026 en 2027 naast elkaar staan",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-29023-771.html",
+      "pub_date": "2026-12-18",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "REACH",
+      "title": "Antwoord op vragen van het lid Kostić over de vloedgolf van PFAS door de groei van de AI-industrie en datacenters",
+      "url": "https://zoek.officielebekendmakingen.nl/ah-1286707.html",
+      "pub_date": "2026-12-18",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "REACH",
+      "title": "Antwoord op vragen van het lid Kostić over de vloedgolf van PFAS door de groei van de AI-industrie en datacenters",
+      "url": "https://zoek.officielebekendmakingen.nl/blg-1286708.html",
+      "pub_date": "2026-12-18",
+      "week": ""
+    },
+    {
+      "source": "EUR-Lex OJ L",
+      "topic": "Medical devices",
+      "title": "Commission Implementing Decision (EU) 2026/2742 of 14 December 2026 on the authorisation to place certain medical devices manufactured by Andocor NV on the Union market in accordance with Regulation (EU) 2017/745 of the European Parliament and of the Council",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L:2026:2742",
+      "pub_date": "2026-12-18",
+      "week": ""
+    },
+    {
+      "source": "EUR-Lex OJ L",
+      "topic": "Douane & Handelsbeleid",
+      "title": "Commission Implementing Regulation (EU) 2026/2719 of 16 December 2026 laying down rules for the application of Regulation (EU) 2026/1395 of the European Parliament and of the Council as regards the suspension for the years 2027-2029 of certain tariff preferences granted to certain GSP beneficiary countries",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L:2026:2719",
+      "pub_date": "2026-12-18",
+      "week": ""
+    },
+    {
+      "source": "EUR-Lex OJ L",
+      "topic": "Douane & Handelsbeleid",
+      "title": "Commission Implementing Regulation (EU) 2026/2819 of 17 December 2026 on the distribution of tariff quotas opened under Regulation (EU) 2026/1384 of the European Parliament and of the Council addressing the negative trade-related effects of global overcapacity on the Union steel market and amending Regulation (EU) 2020/2170, amending Commission Implementing Regulation (EU) 2026/1930 and repealing Commission Implementing Regulation (EU) 2026/1457",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L:2026:2819",
+      "pub_date": "2026-12-18",
+      "week": ""
+    }
+  ],
+  "counts": [
+    {
+      "label": "Staatsblad NL",
+      "date_str": "18-12-2026 t/m 20-12-2026",
+      "relevant": 0,
+      "total": 3,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Staatscourant – Ministerie",
+      "date_str": "18-12-2026 t/m 20-12-2026",
+      "relevant": 0,
+      "total": 40,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Staatscourant – Dienst/agentschap",
+      "date_str": "18-12-2026 t/m 20-12-2026",
+      "relevant": 0,
+      "total": 53,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Parlementaire documenten NL",
+      "date_str": "18-12-2026 t/m 20-12-2026",
+      "relevant": 3,
+      "total": 162,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "refLex Chrono BE",
+      "date_str": "18-12-2026 t/m 20-12-2026",
+      "relevant": 0,
+      "total": 0,
+      "api_error": true,
+      "note": "HTTPConnectionPool(host='reflex.raadvst-consetat.be', port=80): Max retries exceeded with url: /reflex/?page=chrono&c=list_get&d=list&year=2026&month=12 (Caused by ConnectTimeoutError(<HTTPConnection(host='reflex.raadvst-consetat.be', port=80) at 0x7fb77756a060>, 'Connection to reflex.raadvst-consetat.be timed out. (connect timeout=20)'))"
+    },
+    {
+      "label": "BE Staatsblad",
+      "date_str": "18-12-2026 t/m 20-12-2026",
+      "relevant": 0,
+      "total": 0,
+      "api_error": false,
+      "note": "Telling via inhoudstafel (summary.pl), niet via de zoekpagina op ejustice.just.fgov.be — telling handmatig verifiëren"
+    },
+    {
+      "label": "EC Nieuws",
+      "date_str": "2026-12-18 t/m 2026-12-20",
+      "relevant": 0,
+      "total": 6,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "EUR-Lex OJ L",
+      "date_str": "2026-12-18 t/m 2026-12-20",
+      "relevant": 3,
+      "total": 19,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "EUR-Lex OJ C",
+      "date_str": "2026-12-18 t/m 2026-12-20",
+      "relevant": 0,
+      "total": 34,
+      "api_error": false,
+      "note": ""
+    }
+  ],
+  "antidumping": []
+}
