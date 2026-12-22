@@ -1,0 +1,125 @@
+{
+  "kind": "daily",
+  "id": "2026-12-21",
+  "label": "21 december 2026",
+  "from": "2026-12-21",
+  "to": "2026-12-21",
+  "generated_at": "2026-12-22T12:50:48+00:00",
+  "publications": [
+    {
+      "source": "Staatscourant – Ministerie",
+      "topic": "ESPR/Ecodesign",
+      "title": "Regeling van de Minister van Klimaat en Groene Groei van 17 december 2026, nr. IenW/BSK-2026/13965, houdende regels ter uitvoering van de EU-verordening ecologisch ontwerp duurzame producten (Uitvoeringsregeling EU-verordening ecologisch ontwerp duurzame producten)",
+      "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-43371.html",
+      "pub_date": "2026-12-21",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "ESPR/Ecodesign",
+      "title": "Beslisnota bij nota naar aanleiding van het verslag inzake Regels ter implementatie van richtlijn (EU) 2024/1799 van het Europees Parlement en de Raad van 13 juni 2024 betreffende gemeenschappelijke regels ter bevordering van de reparatie van goederen en tot wijziging van Verordening (EU) 2017/2394 en de Richtlijnen (EU) 2019/771 en (EU) 2020/1828 (Implementatiewet richtlijn bevordering van reparatie) (Kamerstuk 36996)",
+      "url": "https://zoek.officielebekendmakingen.nl/blg-1286859.html",
+      "pub_date": "2026-12-21",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "ESPR/Ecodesign",
+      "title": "Regels ter implementatie van richtlijn (EU) 2024/1799 van het Europees Parlement en de Raad van 13 juni 2024 betreffende gemeenschappelijke regels ter bevordering van de reparatie van goederen en tot wijziging van Verordening (EU) 2017/2394 en de Richtlijnen (EU) 2019/771 en (EU) 2020/1828 (Implementatiewet richtlijn bevordering van reparatie); Nota n.a.v. het (nader/tweede nader/enz.) verslag; Nota naar aanleiding van het verslag",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-1286858.html",
+      "pub_date": "2026-12-21",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "REACH",
+      "title": "Het onderzoeksrapport 'PFAS-metingen bij Chemours'",
+      "url": "https://zoek.officielebekendmakingen.nl/kv-1286843.html",
+      "pub_date": "2026-12-21",
+      "week": ""
+    },
+    {
+      "source": "EUR-Lex OJ L",
+      "topic": "Douane & Handelsbeleid",
+      "title": "Council Regulation (EU) 2026/2822 of 11 December 2026 amending Regulation (EU) 2021/2283 opening and providing for the management of autonomous tariff quotas of the Union for certain agricultural and industrial products",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L:2026:2822",
+      "pub_date": "2026-12-21",
+      "week": ""
+    }
+  ],
+  "counts": [
+    {
+      "label": "Staatsblad NL",
+      "date_str": "21-12-2026",
+      "relevant": 0,
+      "total": 11,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Staatscourant – Ministerie",
+      "date_str": "21-12-2026",
+      "relevant": 1,
+      "total": 32,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Staatscourant – Dienst/agentschap",
+      "date_str": "21-12-2026",
+      "relevant": 0,
+      "total": 54,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Parlementaire documenten NL",
+      "date_str": "21-12-2026",
+      "relevant": 3,
+      "total": 51,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "refLex Chrono BE",
+      "date_str": "21-12-2026",
+      "relevant": 0,
+      "total": 0,
+      "api_error": true,
+      "note": "HTTPConnectionPool(host='reflex.raadvst-consetat.be', port=80): Max retries exceeded with url: /reflex/?page=chrono&c=list_get&d=list&year=2026&month=12 (Caused by ConnectTimeoutError(<HTTPConnection(host='reflex.raadvst-consetat.be', port=80) at 0x7ffb5136f230>, 'Connection to reflex.raadvst-consetat.be timed out. (connect timeout=20)'))"
+    },
+    {
+      "label": "BE Staatsblad",
+      "date_str": "21-12-2026",
+      "relevant": 0,
+      "total": 0,
+      "api_error": false,
+      "note": "Telling via inhoudstafel (summary.pl), niet via de zoekpagina op ejustice.just.fgov.be — telling handmatig verifiëren"
+    },
+    {
+      "label": "EC Nieuws",
+      "date_str": "2026-12-21",
+      "relevant": 0,
+      "total": 8,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "EUR-Lex OJ L",
+      "date_str": "2026-12-21",
+      "relevant": 1,
+      "total": 18,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "EUR-Lex OJ C",
+      "date_str": "2026-12-21",
+      "relevant": 0,
+      "total": 79,
+      "api_error": false,
+      "note": ""
+    }
+  ],
+  "antidumping": []
+}
