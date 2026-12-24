@@ -1,0 +1,149 @@
+{
+  "kind": "daily",
+  "id": "2026-12-23",
+  "label": "23 december 2026",
+  "from": "2026-12-23",
+  "to": "2026-12-23",
+  "generated_at": "2026-12-24T12:40:40+00:00",
+  "publications": [
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "Duurzaamheid",
+      "title": "Succesverhalen Zo verduurzaamt de Green Deal de zorgsector",
+      "url": "https://zoek.officielebekendmakingen.nl/blg-1287078.html",
+      "pub_date": "2026-12-23",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "Duurzaamheid",
+      "title": "Monitor Duurzaamheid en Gezondheid",
+      "url": "https://zoek.officielebekendmakingen.nl/blg-1287079.html",
+      "pub_date": "2026-12-23",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "Duurzaamheid",
+      "title": "Beslisnota bij Kamerbrief over afsluiting programmatische aanpak Duurzaamheid en Gezondheid bij VWS",
+      "url": "https://zoek.officielebekendmakingen.nl/blg-1287081.html",
+      "pub_date": "2026-12-23",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "Duurzaamheid",
+      "title": "Kabinetsaanpak Klimaatbeleid; Brief regering; Afsluiting programmatische aanpak Duurzaamheid en Gezondheid bij VWS",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-1287075.html",
+      "pub_date": "2026-12-23",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "Duurzaamheid",
+      "title": "Resultaten Programma Duurzaamheid en Gezondheid",
+      "url": "https://zoek.officielebekendmakingen.nl/blg-1287076.html",
+      "pub_date": "2026-12-23",
+      "week": ""
+    },
+    {
+      "source": "EUR-Lex OJ L",
+      "topic": "PPWR",
+      "title": "Regulation (EU) 2026/2859 of the European Parliament and of the Council of 18 December 2026 suspending the application of the rules on the appointment of an authorised representative for the extended producer responsibility for packaging and packaging waste under Regulation (EU) 2025/40 (Text with EEA relevance)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L:2026:2859",
+      "pub_date": "2026-12-23",
+      "week": ""
+    },
+    {
+      "source": "EUR-Lex OJ L",
+      "topic": "Douane & Handelsbeleid",
+      "title": "Commission Implementing Regulation (EU) 2026/2804 of 21 December 2026 amending Commission Implementing Regulation (EU) 2020/1988 regarding the creation and management of certain tariff quotas following the Comprehensive Economic Partnership Agreement between the European Union and Indonesia",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L:2026:2804",
+      "pub_date": "2026-12-23",
+      "week": ""
+    },
+    {
+      "source": "EUR-Lex OJ C",
+      "topic": "REACH",
+      "title": "Summary of European Commission Decisions on authorisations for the placing on the market for the use and/or for use of substances listed in Annex XIV to Regulation (EC) No 1907/2006 of the European Parliament and of the Council concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH) (Published pursuant to Article 64(9) of Regulation (EC) No 1907/2006)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:C:2026:6592",
+      "pub_date": "2026-12-23",
+      "week": ""
+    }
+  ],
+  "counts": [
+    {
+      "label": "Staatsblad NL",
+      "date_str": "2026-12-23",
+      "relevant": 0,
+      "total": 0,
+      "api_error": true,
+      "note": "HTTPSConnectionPool(host='repository.overheid.nl', port=443): Max retries exceeded with url: /sru?version=1.2&operation=searchRetrieve&query=%28c.product-area%3D%3Dofficielepublicaties%29and%28dt.available%3D%3D2026-12-23%29and%28w.publicatienaam%3D%3D%22Staatsblad%22%29&maximumRecords=100&startRecord=1 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='repository.overheid.nl', port=443): Read timed out. (read timeout=30)\"))"
+    },
+    {
+      "label": "Staatscourant – Ministerie",
+      "date_str": "23-12-2026",
+      "relevant": 0,
+      "total": 26,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Staatscourant – Dienst/agentschap",
+      "date_str": "23-12-2026",
+      "relevant": 0,
+      "total": 84,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Parlementaire documenten NL",
+      "date_str": "23-12-2026",
+      "relevant": 5,
+      "total": 150,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "refLex Chrono BE",
+      "date_str": "23-12-2026",
+      "relevant": 0,
+      "total": 0,
+      "api_error": true,
+      "note": "HTTPConnectionPool(host='reflex.raadvst-consetat.be', port=80): Max retries exceeded with url: /reflex/?page=chrono&c=list_get&d=list&year=2026&month=12 (Caused by ConnectTimeoutError(<HTTPConnection(host='reflex.raadvst-consetat.be', port=80) at 0x7f36af372780>, 'Connection to reflex.raadvst-consetat.be timed out. (connect timeout=20)'))"
+    },
+    {
+      "label": "BE Staatsblad",
+      "date_str": "23-12-2026",
+      "relevant": 0,
+      "total": 0,
+      "api_error": false,
+      "note": "Telling via inhoudstafel (summary.pl), niet via de zoekpagina op ejustice.just.fgov.be — telling handmatig verifiëren"
+    },
+    {
+      "label": "EC Nieuws",
+      "date_str": "2026-12-23",
+      "relevant": 0,
+      "total": 9,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "EUR-Lex OJ L",
+      "date_str": "2026-12-23",
+      "relevant": 2,
+      "total": 24,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "EUR-Lex OJ C",
+      "date_str": "2026-12-23",
+      "relevant": 1,
+      "total": 37,
+      "api_error": false,
+      "note": ""
+    }
+  ],
+  "antidumping": []
+}
