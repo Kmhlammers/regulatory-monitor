@@ -1,0 +1,117 @@
+{
+  "kind": "daily",
+  "id": "2026-12-24",
+  "label": "24 december 2026",
+  "from": "2026-12-24",
+  "to": "2026-12-24",
+  "generated_at": "2026-12-25T12:20:06+00:00",
+  "publications": [
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "REACH",
+      "title": "Milieuraad; Brief regering; Non-paper PFAS en onderzoeksrapport over de EU CO2-emmissienormen",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-1287242.html",
+      "pub_date": "2026-12-24",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "REACH",
+      "title": "Non-paper to take action on the PFAS restriction",
+      "url": "https://zoek.officielebekendmakingen.nl/blg-1287243.html",
+      "pub_date": "2026-12-24",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "Elektrische apparaten",
+      "title": "Rapport Apparatuurgebruik en Helmdracht Fietsers 2026",
+      "url": "https://zoek.officielebekendmakingen.nl/blg-1287238.html",
+      "pub_date": "2026-12-24",
+      "week": ""
+    },
+    {
+      "source": "Parlementaire documenten NL",
+      "topic": "REACH",
+      "title": "Beslisnota bij Kamerbrief over non-paper PFAS en onderzoeksrapport over de EU CO2-emmissienormen",
+      "url": "https://zoek.officielebekendmakingen.nl/blg-1287245.html",
+      "pub_date": "2026-12-24",
+      "week": ""
+    }
+  ],
+  "counts": [
+    {
+      "label": "Staatsblad NL",
+      "date_str": "24-12-2026",
+      "relevant": 0,
+      "total": 0,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Staatscourant – Ministerie",
+      "date_str": "24-12-2026",
+      "relevant": 0,
+      "total": 17,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Staatscourant – Dienst/agentschap",
+      "date_str": "24-12-2026",
+      "relevant": 0,
+      "total": 50,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "Parlementaire documenten NL",
+      "date_str": "24-12-2026",
+      "relevant": 4,
+      "total": 73,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "refLex Chrono BE",
+      "date_str": "24-12-2026",
+      "relevant": 0,
+      "total": 0,
+      "api_error": true,
+      "note": "HTTPConnectionPool(host='reflex.raadvst-consetat.be', port=80): Max retries exceeded with url: /reflex/?page=chrono&c=list_get&d=list&year=2026&month=12 (Caused by ConnectTimeoutError(<HTTPConnection(host='reflex.raadvst-consetat.be', port=80) at 0x7ff7f59736f0>, 'Connection to reflex.raadvst-consetat.be timed out. (connect timeout=20)'))"
+    },
+    {
+      "label": "BE Staatsblad",
+      "date_str": "24-12-2026",
+      "relevant": 0,
+      "total": 0,
+      "api_error": false,
+      "note": "Telling via inhoudstafel (summary.pl), niet via de zoekpagina op ejustice.just.fgov.be — telling handmatig verifiëren"
+    },
+    {
+      "label": "EC Nieuws",
+      "date_str": "2026-12-24",
+      "relevant": 0,
+      "total": 0,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "EUR-Lex OJ L",
+      "date_str": "2026-12-24",
+      "relevant": 0,
+      "total": 0,
+      "api_error": false,
+      "note": ""
+    },
+    {
+      "label": "EUR-Lex OJ C",
+      "date_str": "2026-12-24",
+      "relevant": 0,
+      "total": 0,
+      "api_error": false,
+      "note": ""
+    }
+  ],
+  "antidumping": []
+}
